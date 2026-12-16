@@ -11,3 +11,11 @@
 [看作品与交互演示](https://minkanghu520-bit.github.io/hands-free/) · [项目仓库](https://github.com/minkanghu520-bit/hands-free)
 
 *演示中的报价、设备状态与行程均为模拟。*
+
+## SINAN · 司南
+
+我用 AI 把日常经营分析做成了团队工作台。打开一条异常，查看哪些商品拉低了指标，试算三种补贴方案，再把判断依据留给下一位跟进的人。
+
+[在线体验司南](https://minkanghu520-bit.github.io/sinan/) · [项目仓库](https://github.com/minkanghu520-bit/sinan)
+
+*公开版采用合成数据，协作流程在浏览器本地模拟。*
