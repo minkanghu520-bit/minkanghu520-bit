@@ -29,3 +29,7 @@ I built SINAN with AI to help my team investigate changes in performance. In the
 
 *公开版采用合成数据，协作流程在浏览器本地模拟。*  
 *The demo uses synthetic data and simulates teamwork in your browser.*
+
+---
+
+`AI Builder` `Multi-device Automation` `AI Workspaces` `Business Analytics` `多机自动化` `经营分析` `AI 应用`
