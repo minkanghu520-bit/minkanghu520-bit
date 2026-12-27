@@ -6,6 +6,8 @@
 我把跨 App 的重复操作做成自动化流程，从拆任务、派发到核对结果。上班研究 AI，下班研究怎么过周末。  
 I build tools that split work across apps and devices, assign tasks and check the results. At work, I explore AI. After hours, I plan my next weekend.
 
+[X / Twitter: @Melioxoh](https://x.com/Melioxoh)
+
 > 以下作品均源自企业项目实践，公开版使用模拟数据，仅供展示。原系统不开源，演示代码未授予开源许可。
 >
 > These demos use simulated data and draw on projects I built at work. The original systems are closed source. The demos carry no open-source license.
